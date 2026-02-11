@@ -81,8 +81,7 @@ export const PROJECTS = [
     title: "Agalia (Healthcare Platform)",
     description:
       "A healthcare staffing and management platform that streamlines onboarding, scheduling, compliance, and communication between Admins, Facility Owners, and Nurses.",
-    image:
-      "/Agalia-Healthcare.jpg",
+    image: "/Agalia-Healthcare.jpg",
     tags: ["React.js", "APIs", "Redux", "Admin Panel"],
     github: "#",
     demo: "#",
@@ -91,8 +90,7 @@ export const PROJECTS = [
     title: "CodXpo (Learning & Mentorship Platform)",
     description:
       "A platform connecting instructors and clients for live 1:1 coding sessions, mentorship, paid lectures, and learning content such as blogs, videos, and real project tasks. Integrated with Razorpay for secure payments.",
-    image:
-      "/CodXpo-Learning.png",
+    image: "/CodXpo-Learning.png",
     tags: [
       "Next.js",
       "TypeScript",
@@ -103,6 +101,15 @@ export const PROJECTS = [
     ],
     github: "#",
     demo: "#",
+  },
+  {
+    title: "DocHub",
+    description:
+      "A cloud storage platform similar to Google Drive that allows users to upload, manage, organize, and share files and folders securely. Features include real-time file updates, folder hierarchy management, search and sorting functionality, and secure authentication. Integrated with a scalable backend API for file storage and access control.",
+    image: "/Dochub.png",
+    tags: ["React.js", "TypeScript", "Redux Saga", "REST API"],
+    github: "#",
+    demo: "https://quivio-cwo-stg.quivio.com/documents/folders",
   },
 ];
 
